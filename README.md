@@ -4,6 +4,16 @@
 
 长安大学校园常用入口的个人整理版。网页收录 12 个常用网站和 1 份校园指南，另列 13 项软件与小程序、20 个微信及 QQ 公众平台。信息来自[长安大学校园频道](https://pd.qq.com/g/j9vmj3t6qp)于 2024 年 7 月 30 日发布的《CHUer常用软件、网址及公众平台》。请以学校最新通知为准。
 
+## iPhone 主屏幕版
+
+在 iPhone 上用 Safari 打开 [校园导航](https://aoji1999.github.io/chuer-campus/)，也可以用相机扫描电脑网页“下载应用”里的二维码。点 Safari 的“共享”，选择“添加到主屏幕”。如果出现“作为网页 App 打开”选项，请将它打开，再点“添加”。
+
+从主屏幕首次启动时请联网，等页面底部显示“目录已可离线使用”。以后可以离线查找和管理目录，访问外部网站仍需联网。浏览器或系统清理缓存后，需要重新联网打开。网页与主屏幕版的本地收藏可能分开保存。
+
+手机底部可切换网站、收藏、应用和公众平台。在“网站”上方横滑分类栏，点右侧的调节按钮管理分类。
+
+手机默认在当前窗口直接打开网站。若访问失败，点“···”复制网址到 Safari 测试，或查看“连接帮助”。如果只有校内资源无法访问，请参考[长安大学 VPN 系统使用指南](https://xwc.chd.edu.cn/2020/1029/c7845a165631/page.htm)。校园导航只保存目录，无法替代目标网站的网络连接及登录认证。
+
 ## Windows 桌面图标
 
 将 [CHUer.exe](https://aoji1999.github.io/chuer-campus/CHUer.exe) 保存到桌面，文件本身就有蓝色钟楼图标。也可以下载 ZIP 解压后，将其中的 CHUer.exe 单独放到桌面。无需另存图标、安装软件或使用管理员权限。
@@ -22,4 +32,5 @@
 
 ## 维护
 
-页面、样式、图标和插图均内嵌于 index.html，网页版无需构建。Windows 桌面版源码为 Launcher.cs。在 Windows 上运行 build.cmd 可将 index.html 和 CHUer.ico 重新编译进 CHUer.exe。维护默认网站可查找 const seeds，维护应用和账号可查找 addGroup。已有本地修改的浏览器会优先读取已保存的目录。
+基础页面为 index.html，主屏幕版本还使用 manifest.json、sw.js 与 PNG 图标。发布时保留这些文件，变更离线资源时更新 sw.js 里的缓存版本。Windows 桌面版源码为 Launcher.cs。在 Windows 上运行 build.cmd 可将 index.html 和 CHUer.ico 重新编译进 CHUer.exe。维护默认网站可查找 const seeds，维护应用和账号可查找 addGroup。已有本地修改的浏览器会优先读取已保存的目录。
+

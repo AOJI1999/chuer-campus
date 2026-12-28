@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "CHUer 校园导航",
+  "short_name": "CHUer",
+  "lang": "zh-CN",
+  "description": "长安大学校园常用网站、软件和公众平台。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#f4f7fc",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
